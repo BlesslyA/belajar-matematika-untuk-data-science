@@ -1,0 +1,14 @@
+# Materi soal milik Dicoding
+*.pdf
+
+# Jawaban Knowledge Check dan paket submission
+*.xlsx
+*.zip
+
+# Template asli sebelum dikerjakan
+_template_asli/
+
+# Berkas sementara
+.ipynb_checkpoints/
+__pycache__/
+~$*
